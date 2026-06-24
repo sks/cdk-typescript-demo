@@ -15,7 +15,7 @@ describe('SampleStack', () => {
         ServerSideEncryptionConfiguration: [
           {
             ServerSideEncryptionByDefault: {
-              SSEAlgorithm: 'AES256',
+              SSEAlgorithm: 'aws:kms',
             },
           },
         ],
